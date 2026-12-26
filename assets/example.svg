@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="436" viewBox="0 0 1200 436" role="img" aria-labelledby="title desc">
+  <title id="title">From revisions to one prompt</title>
+  <desc id="desc">A request for a chart and searchable orders becomes an offline order table. Typing 41 shows only PO-41 and clearing the search restores both orders.</desc>
+  <defs>
+    <linearGradient id="ocean" x2="1" y2="1">
+      <stop stop-color="#102c46"/>
+      <stop offset="1" stop-color="#061427"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#699ebc" opacity=".17"/>
+    </pattern>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill:#f3f9ff; font-size:22px }
+      .label { font-size:16px; font-weight:600; letter-spacing:2.2px; fill:#b4cfe4 }
+      .code { font:600 22px 'SFMono-Regular', Consolas, monospace }
+      .heading { font-size:30px; font-weight:600 }
+      .muted { font-size:19px; fill:#b4cfe4 }
+      .bold { font-size:24px; font-weight:600 }
+      .mint { fill:#74f1dc }
+      .gold { fill:#ffcf80 }
+      .wire { fill:none; stroke:#7ddbcf; stroke-width:2; stroke-linejoin:round; stroke-linecap:round }
+      .warm { stroke:#ffcf80 }
+      .center { text-anchor:middle }
+    </style>
+  </defs>
+  <rect width="1200" height="436" rx="18" fill="url(#ocean)"/>
+  <rect width="1200" height="436" rx="18" fill="url(#grid)"/>
+  <text x="46" y="52" class="heading">From revisions to one prompt</text>
+  <text x="1154" y="50" text-anchor="end" class="label">REPLAY  /  ORDERS.HTML</text>
+  <path d="M46 78H1154" stroke="#37516b"/>
+  <text x="46" y="125" class="label">CONVERSATION</text>
+  <path d="M58 168V351" stroke="#48748c" stroke-width="2"/>
+  <g>
+    <circle cx="58" cy="169" r="7" fill="#9ccde6"/>
+    <text x="87" y="176" class="bold">Add a chart and search.</text>
+    <text x="87" y="208" class="muted">Use PO-17 and PO-41.</text>
+    <circle cx="58" cy="259" r="7" fill="#ffcf80"/>
+    <text x="87" y="266" class="bold gold">Drop the chart. Work offline.</text>
+    <text x="87" y="298" class="muted">Keep the search.</text>
+    <circle cx="58" cy="349" r="7" fill="#74f1dc"/>
+    <text x="87" y="356" class="bold mint">Match partial IDs as I type.</text>
+    <text x="87" y="388" class="muted">Typing 41 leaves only PO-41.</text>
+  </g>
+  <g class="wire">
+    <path d="M446 169C505 169 488 259 537 259" opacity=".55"/>
+    <path d="M446 349C505 349 488 259 537 259" opacity=".8"/>
+    <path d="M446 259H563m-10 -10 10 10-10 10"/>
+  </g>
+  <rect x="589" y="106" width="565" height="297" rx="14" fill="#102e42" stroke="#376679"/>
+  <text x="619" y="145" class="label mint">STANDALONE PROMPT</text>
+  <g>
+    <text x="619" y="189">Create one self-contained orders.html file.</text>
+    <text x="619" y="224">Embed PO-17 and PO-41 in a table. Filter by</text>
+    <text x="619" y="259">partial ID as I type. Keep it offline and omit</text>
+    <text x="619" y="294">the chart. Clearing search restores both rows.</text>
+  </g>
+  <path d="M619 318H1124" stroke="#386477"/>
+  <text x="619" y="367" class="muted">Search</text>
+  <rect x="700" y="337" width="79" height="45" rx="7" fill="#091e30" stroke="#47768b"/>
+  <text x="740" y="367" class="code center">41</text>
+  <path class="wire" d="M797 359H851m-8 -8 8 8-8 8"/>
+  <text x="875" y="367" class="code mint">PO-41</text>
+  <text x="1124" y="367" text-anchor="end" class="muted">1 of 2 rows</text>
+</svg>
