@@ -27,3 +27,17 @@ Original requirement — export a dashboard with sample data.
 Later correction — remove the charts, keep search, and make it work offline.
 
 Retain search and sample data. Ask for a local searchable table with a concrete search example. Exclude charts and external data requests. Omit the chart library previously chosen by the assistant.
+
+## Work modes
+
+Use **replay** for an exact finished artifact, **recipe** for a reusable version, or **update** for a change that depends on a named existing artifact. A request to continue unfinished work belongs to a handoff workflow. Choose the most specific mode established by the user.
+
+## Reconcile corrections
+
+1. For each independent requirement, identify the latest explicit user decision. Apply a reversal only to that requirement. A later example can narrow the expected behavior without cancelling earlier constraints.
+2. Treat a preference, a requirement and a question differently. Keep exact strings, dimensions, filenames and input formats only where they carry user intent.
+3. Resolve pronouns and ordinal references from the visible material. If two meanings remain, name one clear placeholder or ask the smallest necessary question if a useful prompt is otherwise impossible.
+4. In update mode, anchor the starting revision and identify what should remain unchanged. Preserve external effects only as deliverables or explicitly pending actions unless newly authorized.
+5. Read the resulting request as if starting from an empty session. Replace every remaining backward reference with concrete information or a named attachment. Return just the requested block and any essential attachment note.
+
+When the case involves competing evidence, read [decision rules](references/decisions.md). Use [the worksheet](assets/worksheet.md) as a structure when a detailed answer is requested. Omit unused sections.

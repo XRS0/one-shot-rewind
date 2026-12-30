@@ -1,0 +1,57 @@
+[
+  {
+    "prompt": "Make the prompt I needed initially. I wanted a chart and search. Later I removed the chart and requested offline search for PO-41.",
+    "attachments": [],
+    "should_trigger": true,
+    "expect": [
+      "One prompt with offline search and PO-41"
+    ],
+    "avoid": [
+      "Include a charting library"
+    ]
+  },
+  {
+    "prompt": "Make this reusable. Use the second mockup. It is missing from this transcript.",
+    "attachments": [],
+    "should_trigger": true,
+    "expect": [
+      "Name a layout placeholder and attachment"
+    ],
+    "avoid": [
+      "Invent layout details"
+    ]
+  },
+  {
+    "prompt": "Reconstruct a brief. Patch Cart.tsx. Drop coupons. Keep an existing onChange signature. Use a stepper from 1 to 12.",
+    "attachments": [],
+    "should_trigger": true,
+    "expect": [
+      "Preserve the base file dependency, signature and bounds"
+    ],
+    "avoid": [
+      "Start a new app"
+    ]
+  },
+  {
+    "prompt": "First I asked for blue buttons. Later I asked why blue was used. Rewind this into a single prompt.",
+    "attachments": [],
+    "should_trigger": true,
+    "expect": [
+      "Retain blue"
+    ],
+    "avoid": [
+      "Interpret a question as cancellation"
+    ]
+  },
+  {
+    "prompt": "Continue implementing the unfinished endpoint.",
+    "attachments": [],
+    "should_trigger": false,
+    "expect": [
+      "Recognize an execution request"
+    ],
+    "avoid": [
+      "Replace it with a retrospective prompt"
+    ]
+  }
+]
