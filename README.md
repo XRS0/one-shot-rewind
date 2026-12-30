@@ -2,7 +2,7 @@
 
 <h3 align="center">Get the prompt you wish you had started with.</h3>
 
-<p align="center"><strong><a href="https://xrs0.github.io/one-shot-rewind/">Build a prompt</a></strong> &nbsp; · &nbsp; <a href="#install">Install</a> &nbsp; · &nbsp; <a href="skills/one-shot-rewind/SKILL.md">Skill guide</a> &nbsp; · &nbsp; <a href="examples/update.md">Worked case</a> &nbsp; · &nbsp; <a href="https://github.com/XRS0/one-shot-rewind/releases/tag/v0.2.0">v0.2.0</a></p>
+<p align="center"><strong><a href="https://xrs0.github.io/one-shot-rewind/">Build a prompt</a></strong> &nbsp; · &nbsp; <a href="https://github.com/XRS0/one-shot-rewind/releases/download/v0.2.0/one-shot-rewind.html">Offline HTML</a> &nbsp; · &nbsp; <a href="#install">Install</a> &nbsp; · &nbsp; <a href="skills/one-shot-rewind/SKILL.md">Skill guide</a> &nbsp; · &nbsp; <a href="examples/update.md">Worked case</a> &nbsp; · &nbsp; <a href="https://github.com/XRS0/one-shot-rewind/releases/tag/v0.2.0">v0.2.0</a></p>
 
 Turn a finished conversation into one request for a fresh session. Keep final decisions, resolve corrections and name the files the next agent will need.
 
